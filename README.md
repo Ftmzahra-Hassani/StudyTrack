@@ -100,12 +100,6 @@ The tests cover task creation, retrieval, updating, deletion, completion, input 
 
 All eight tests pass successfully.
 
-# Demo Video
-
-Watch the project demonstration:
-
-"StudyTrack – CS50P Final Project" (https://youtu.be/6-gVhhyoZjY)
-
 What I Learned
 
 Developing StudyTrack was an opportunity to apply the Python concepts learned throughout CS50's Introduction to Programming with Python.
