@@ -1,14 +1,14 @@
-StudyTrack – Smart Study Planner
+## StudyTrack – Smart Study Planner
 
-CS50P Final Project
+# CS50P Final Project
 
-Overview
+# Overview
 
 StudyTrack is a command-line study planner developed using Python. It helps students organize their academic tasks, manage deadlines, record study sessions, and monitor their study progress.
 
 The application uses SQLite to store information permanently, so tasks and study sessions remain available even after the program is closed.
 
-Features
+# Features
 
 - Add new academic tasks.
 - View all tasks.
